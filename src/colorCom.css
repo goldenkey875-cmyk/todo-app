@@ -1,0 +1,28 @@
+.black {
+    background-color: black;
+    height: 100vh;
+}
+
+.red {
+    background-color: red;
+    height: 100vh;
+}
+
+.blue {
+    background-color: rgb(43, 43, 122);
+    height: 100vh;
+}
+
+.yellow {
+    background-color: yellow;
+    height: 100vh;
+}
+
+.green {
+    background-color: green;
+    height: 100vh;
+}
+
+.hello{
+    background-color: aqua;
+}
